@@ -165,21 +165,6 @@ nav .container {
 
 .legal-section a:hover { color: var(--accent); }
 
-.legal-placeholder {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    background: rgba(234, 179, 8, 0.08);
-    border: 1px solid rgba(234, 179, 8, 0.2);
-    color: #eab308;
-    padding: 0.15rem 0.65rem;
-    border-radius: 6px;
-    font-size: 0.82rem;
-    font-weight: 600;
-}
-
-.legal-placeholder svg { width: 13px; height: 13px; }
-
 footer {
     border-top: 1px solid var(--dark-border);
     padding: 2rem 0;
